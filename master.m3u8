@@ -2,7 +2,9 @@
 #EXTINF:-1 group-title="" tvg-logo="",Gobx Premium
 https://f.top4top.io/m_39075cxu81.mp4
 #EXTINF:-1 tvg-logo="https://aloula.faulio.com/storage/mediagallery/da/6c/fullhd_7eaf7e165c4cad5b3a45eff65d2011e18be5d670.png" group-title="GOBX-ISLAMIC",Saudia Quran FHD
+http://m.live.net.sa:1935/live/quran/chunklist_w736147629.m3u8
 #EXTINF:-1 tvg-logo="https://aloula.faulio.com/storage/mediagallery/33/92/fullhd_879e557011826f507a045b4e0b4c3b57ba93edae.png" group-title="GOBX-ISLAMIC",Saudia Sonnah FHD
+http://m.live.net.sa:1935/live/sunnah/chunklist_w1467607992.m3u8
 #EXTINF:-1 tvg-logo="" group-title="GOBX-ISLAMIC",IQRAA HD
 #EXTINF:-1 tvg-logo="" group-title="GOBX-ISLAMIC",QURAN ONE
 #EXTINF:-1 tvg-logo="" group-title="GOBX-ISLAMIC",AL RESALAH HD
@@ -15,20 +17,21 @@ https://f.top4top.io/m_39075cxu81.mp4
 
 
 #EXTINF:-1 group-title="GOBX-ALGERIA" tvg-logo="https://i.postimg.cc/g0GxQ2VX/Logo-de-TV1-Algerie-(2020)-svg.png",programme nation HD
-http://ar.ycncdn.online/live/016/index.m3u8
+http://watchnowone.cc:80/live/MW3CDY9/KLVNJP4/1041.ts
 #EXTINF:-1 group-title="GOBX-ALGERIA" tvg-logo="https://i.postimg.cc/NMG6w4cw/Canal-Algerie.png",Canal algerie HD
 http://ar.ycncdn.online/live/068/index.m3u8
 #EXTINF:-1 group-title="GOBX-ALGERIA" tvg-logo="https://i.postimg.cc/Fzxrjjqs/entv.png",A3 HD
-http://ar.ycncdn.online/live/002/index.m3u8
+http://watchnowone.cc:80/live/MW3CDY9/KLVNJP4/1039.ts
 #EXTINF:-1 group-title="GOBX-ALGERIA" tvg-logo="https://i.postimg.cc/NfMqJq2y/Logo-de-TV4-Algerie-version-arabe-(2020)-svg.png",TV 4
-http://ar.ycncdn.online/live/003/index.m3u8 
+http://watchnowone.cc:80/live/MW3CDY9/KLVNJP4/7266.ts 
 #EXTINF:-1 group-title="GOBX-ALGERIA" tvg-logo="https://i.postimg.cc/FKKTmNmC/Logo-de-TV5-Algerie-(2020)-svg.png",TV 5 
+http://watchnowone.cc:80/live/MW3CDY9/KLVNJP4/7265.ts
 #EXTINF:-1 group-title="GOBX-ALGERIA" tvg-logo="https://i.postimg.cc/mk3YC5BZ/Logo-de-TV6-Algerie-(2020)-svg.png",TV 6 HD
-http://ar.ycncdn.online/live/004/index.m3u8
+http://watchnowone.cc:80/live/MW3CDY9/KLVNJP4/1012.ts
 #EXTINF:-1 group-title="GOBX-ALGERIA" tvg-logo="https://i.postimg.cc/mDshC2D6/TV7-svg.png",TV 7 ELMAARIFA HD
-http://ar.ycncdn.online/live/005/index.m3u8
+http://watchnowone.cc:80/live/MW3CDY9/KLVNJP4/1088872.ts
 #EXTINF:-1 group-title="GOBX-ALGERIA" tvg-logo="https://i.postimg.cc/853jnBPN/TV8.png",TV 8 EDHAKIRA HD
-http://ar.ycncdn.online/live/069/index.m3u8
+http://watchnowone.cc:80/live/MW3CDY9/KLVNJP4/1088871.ts
 #EXTINF:-1 group-title="GOBX-ALGERIA" tvg-logo="https://www.entv.dz/sites/default/files/styles/thumbnail/public/logos/logo-entv-tV9.png.webp?itok=OYK_Upop",TV 9 BARLAMANIYA HD
 http://ar.ycncdn.online/live/008/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/x1RWYhRK/ECHROK.png" group-title="GOBX-ALGERIA",ECHOUROUK TV HD
@@ -46,6 +49,7 @@ http://ar.ycncdn.online/live/009/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.zahratv.net/cdn/about/Logo11.png" group-title="GOBX-ALGERIA",ZAHRA TV
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/d/db/Almagharibia_tv_channel.png/250px-Almagharibia_tv_channel.png" group-title="GOBX-ALGERIA",ALMAGHARIBIA TV
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/3R27PK2N/Al-Fajer-TV-preview-rev-1.png" group-title="GOBX-ALGERIA",AL FAJER TV
+https://live.alfajertv.com/hls/ftv1_720p/index.m3u8?md5=KhV4DQZef1-5tAOQ-dUpKA&expires=1797464063
 http://ar.ycncdn.online/live/011/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/zvvZgwFS/n1.png" group-title="GOBX-TUNISIA",AL WATANIA 1 HD
@@ -85,13 +89,13 @@ http://ar.ycncdn.online/live/021/index.m3u8
 #EXTINF:-1 group-title="GOBX-KIDS" tvg-logo="", FHD
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/B6Gwn4Xc/Mbc1logo-(2).png" group-title="GOBX-MBC_NOW",mbc 1 HD
-http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_1/index.m3u8
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1/15cf99af5de54063fdabfefe66adc075/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Kv9Rt5Sq/MBC2-Logo-svg.png" group-title="GOBX-MBC_NOW",mbc 2 HD
 http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_2/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/J0Z5GddT/MBC-3-Logo-svg.png" group-title="GOBX-MBC_NOW",mbc 3 HD
-http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_3/index.m3u8
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/2ybhZBq0/MBC-4-Logo-svg.png" group-title="GOBX-MBC_NOW",mbc 4 HD
-http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_4/index.m3u8
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-4/24f134f1cd63db9346439e96b86ca6ed/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/T1wQHwKL/MBC-5-Logo-svg.png" group-title="GOBX-MBC_NOW",mbc 5
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/wTGzTRHY/MBC-Action-Logo-svg.png" group-title="GOBX-MBC_NOW",mbc action HD
@@ -99,13 +103,13 @@ http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_action/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/8zQM7Hh0/MBC-Max-logo.png" group-title="GOBX-MBC_NOW",mbc max HD
 http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_max/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/sDw1r4T1/MBC-Bollywood-Logo-svg.png" group-title="GOBX-MBC_NOW",mbc bollywood HD
-http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_bollywood/index.m3u8
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/x1QZQLFx/images-K.png" group-title="GOBX-MBC_NOW",zee aflam
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/wBGF1N0d/Zee-Alwan-2025.png" group-title="GOBX-MBC_NOW",zee alwan
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/RZpRNfZT/MBC-Drama-Logo-svg.png" group-title="GOBX-MBC_NOW",mbc drama HD
-http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_drama/index.m3u8
+https://shd-gcp-live-orng.shahid.net/live/bitmovin-mbc-drama/2c28a458e2f3253e678b07ac7d13fe71/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Kz6p4TQP/MBC-Drama-Plus-TV-Channel-Logo.png" group-title="GOBX-MBC_NOW",mbc drama+ HD
-http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_drama_plus/index.m3u8
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/tJLTCLCy/mbc-variety.png" group-title="GOBX-MBC_NOW",mbc variety plus HD
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/KYMymR3J/ZOOM.png" group-title="GOBX-MBC_NOW",mbc zoom HD
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/LsbhbYK5/PLUS.png" group-title="GOBX-MBC_NOW",mbc plus HD
@@ -117,6 +121,8 @@ http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_drama_plus/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/wT4KJhhs/TEN.png" group-title="GOBX-MBC_NOW",mbc ten + HD
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Kv0bfXyz/PREMM.png" group-title="GOBX-MBC_NOW",mbc premium 1 HD
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/59qbHY7q/PREMM.png" group-title="GOBX-MBC_NOW",mbc premium 2 HD
+#EXTINF:-1 tvg-logo="https://www.lyngsat.com/logo/tv/mm/mbc-persia-sa.svg" group-title="GOBX-MBC_NOW",mbc persia HD
+https://hls.mbcpersia.live/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/653g9yD9/EG.png" group-title="GOBX-MBC_NOW",mbc lift + HD
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/65fqN1x4/POWRE.png" group-title="GOBX-MBC_NOW",mbc power + HD
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/q7zvyJhB/POWRE.png" group-title="GOBX-MBC_NOW",mbc power sport + HD
@@ -152,6 +158,8 @@ http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_star_world_hd/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.bein.com/en/wp-content/uploads/sites/3/2020/06/food-network-logo-2018-1.png" group-title="GOBX-DO MANT",beIN FOOD NITWAORK HD
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/JeemTV_logo.png/120px-JeemTV_logo.png" group-title="GOBX-DO MANT",beIN JEEM HD
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_jeem_hd/index.m3u8
+#EXTINF:-1 group-title="GOBX-DO MANT" tvg-logo="",SPACE TOON FHD
+https://live-uae-next.spacetoongo.com/ST_MENA_NEXT/hls/r9p2hjipmw2kl.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/b/bc/BabyTV_logo.png" group-title="GOBX-DO MANT",beIN BABY TV HD
 #EXTINF:-1 tvg-logo="https://www.bein.com/en/wp-content/uploads/sites/3/2020/06/Cartoon-Network-Arabic-1.png" group-title="GOBX-DO MANT",beIN CARTOON NETWORK HD
 #EXTINF:-1 tvg-logo="https://thumb.canalplus.pro/bddpe/unsafe/360x270/smart/56805470" group-title="GOBX-DO MANT",beIN BOOMERANG HD
@@ -179,15 +187,16 @@ http://ar.ycncdn.online/live/082/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/nLpYbdCJ/Screenshot-2026-06-05-222420-preview-rev-1.png" group-title="GOBX-DO MANT",beIN OD KIDS 3 HD
 
 
-#EXTINF:-1 group-title="GOBX-NEWS" tvg-logo="",AL JAZEERA FHD
+#EXTINF:-1 group-title="GOBX-NEWS" tvg-logo="",Al Jazeera FHD
 https://live-hls-web-aja-gcp.thehlive.com/AJA/index.m3u8
-#EXTINF:-1 group-title="GOBX-NEWS" tvg-logo="",AL JAZEERA 2 FHD
-https://live.kwikmotion.com/alaraby2live/alaraby2.smil/alaraby2publish/alaraby2_source/chunks.m3u8
-#EXTINF:-1 group-title="GOBX-NEWS" tvg-logo="",AL JAZEERA MUBASHAR FHD
+#EXTINF:-1 group-title="GOBX-NEWS" tvg-logo="",Al Jazeera 2 FHD
+https://live-hls-web-aja2-gcp.thehlive.com/AJA2/index.m3u8
+#EXTINF:-1 group-title="GOBX-NEWS" tvg-logo="",Al Jazeera Mubasher FHD
 https://live-hls-web-ajm-gcp.thehlive.com/AJM/index.m3u8
-#EXTINF:-1 group-title="GOBX-NEWS" tvg-logo="",AL JAZEERA DOCUMENTARY FHD
+#EXTINF:-1 group-title="GOBX-NEWS" tvg-logo="",Al Jazeera Documentary FHD
 https://live-hls-web-ajd-gcp.thehlive.com/AJD/index.m3u8
-#EXTINF:-1 group-title="GOBX-NEWS" tvg-logo="",AL JAZEERA ENGLISH FHD
+#EXTINF:-1 group-title="GOBX-NEWS" tvg-logo="",Al Jazeera English FHD
+https://live-hls-web-aje-gcp.thehlive.com/AJE/index_14.m3u8
 #EXTINF:-1 group-title="GOBX-NEWS" tvg-logo="",BBC ARABIC FHD
 #EXTINF:-1 group-title="GOBX-NEWS" tvg-logo="",CNBC ARABIYA FHD
 #EXTINF:-1 group-title="GOBX-NEWS" tvg-logo="",RT ARABIC FHD
@@ -195,9 +204,9 @@ https://live-hls-web-ajd-gcp.thehlive.com/AJD/index.m3u8
 #EXTINF:-1 group-title="GOBX-NEWS" tvg-logo="",FRANCE 24 FHD
 https://live.france24.com/hls/live/2037222/F24_AR_HI_HLS/master_5000.m3u8
 #EXTINF:-1 group-title="GOBX-NEWS" tvg-logo="",AL ARABI FHD
-https://live.kwikmotion.com/alaraby1live/alaraby_abr/alaraby1publish/alaraby1_source/chunks.m3u8
+https://live.kwikmotion.com/alaraby1live/alaraby_abr/playlist.m3u8
 #EXTINF:-1 group-title="GOBX-NEWS" tvg-logo="",AL ARABI 2 FHD
-https://live.kwikmotion.com/alaraby2live/alaraby2.smil/playlist.m3u8?orig=arabic
+https://live.kwikmotion.com/alaraby2live/alaraby2.smil/playlist.m3u8
 #EXTINF:-1 group-title="GOBX-NEWS" tvg-logo="",DW ARABIA FHD
 #EXTINF:-1 group-title="GOBX-NEWS" tvg-logo="",SKY NEWS ARABIA FHD
 #EXTINF:-1 group-title="GOBX-NEWS" tvg-logo="",ASHARQ FHD
@@ -221,22 +230,38 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-hadath/2ff87ec4c2f3ede35295a2
 #EXTINF:-1 tvg-logo="https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNADSPORTS1Y2025MAR/ADMNADSPORTS1Y2025MAR-title-logo-en.png" group-title="GOBX-SPORT AR",AD SPORTS 1 FHD
 #EXTINF:-1 tvg-logo="https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNADSPORTS2Y2025MAR/ADMNADSPORTS2Y2025MAR-title-logo-en.png" group-title="GOBX-SPORT AR",AD SPORTS 2 FHD
 #EXTINF:-1 tvg-logo="https://assets.bein.com/mena/sites/4/2020/06/2023_Alkass_1.png" group-title="GOBX-SPORT AR",Alkass Sports one FHD
+https://liveeu-gcps.alkassdigital.net/alkass1-p/main.m3u8?hdnts=exp=1797436336~hmac=fd10dc538d71d27d755bc60f7f524342a3f88de5783e26021613c9b58715da9f
 #EXTINF:-1 tvg-logo="https://assets.bein.com/mena/sites/4/2020/06/2023_Alkass_2.png" group-title="GOBX-SPORT AR",Alkass Sports two FHD
+https://liveeu-gcps.alkassdigital.net/alkass2-p/main.m3u8?hdnts=exp=1797436472~hmac=b1b63aa333556290abc31959ce07f0d018618e59c0e5dc7a2884f808bd6940e9
 #EXTINF:-1 tvg-logo="https://assets.bein.com/mena/sites/4/2020/06/2023_Alkass_3.png" group-title="GOBX-SPORT AR",Alkass Sports three FHD
+https://liveeu-gcps.alkassdigital.net/alkass3-p/main.m3u8?hdnts=exp=1797436501~hmac=9b8f6712e153c53cf3284855ab9434f8a92f8cdfbdb2520eb2c24a9f19edd356
 #EXTINF:-1 tvg-logo="https://assets.bein.com/mena/sites/4/2020/06/2023_Alkass_4.png" group-title="GOBX-SPORT AR",Alkass Sports four FHD
+https://liveeu-gcps.alkassdigital.net/alkass4-p/main.m3u8?hdnts=exp=1797436544~hmac=c32590e81149cc46d4a2131391b2e3189f79c97bec5df7aee7ed7d49f1ea2f8d
 #EXTINF:-1 tvg-logo="https://assets.bein.com/mena/sites/4/2020/06/2023_Alkass_5.png" group-title="GOBX-SPORT AR",Alkass Sports five FHD
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_5/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-logo="https://assets.bein.com/mena/sites/4/2020/06/2023_Alkass_6.png" group-title="GOBX-SPORT AR",Alkass Sports six FHD
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_6/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-logo="https://assets.bein.com/mena/sites/4/2020/06/2023_Alkass_7.png" group-title="GOBX-SPORT AR",Alkass Sports seven FHD
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_7/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-logo="https://assets.bein.com/mena/sites/4/2020/06/2023_Alkass_8.png" group-title="GOBX-SPORT AR",Alkass Sports eight FHD
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_8/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-logo="https://assets.bein.com/mena/sites/4/2020/06/2023_Alkass_9.png" group-title="GOBX-SPORT AR",Alkass Sports nine FHD
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_9/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/dV9wMmJ4/download-preview-rev-1HH.png" group-title="GOBX-SPORT AR",THAMANYA SPORTS 1 FHD
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/dV9wMmJ4/download-preview-rev-1HH.png" group-title="GOBX-SPORT AR",THAMANYA SPORTS 2 FHD
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/dV9wMmJ4/download-preview-rev-1HH.png" group-title="GOBX-SPORT AR",THAMANYA SPORTS 3 FHD
 #EXTINF:-1 tvg-logo="" group-title="GOBX-SPORT AR",JORDAN SPORTS
+https://jrtv-live.ercdn.net/jordansporthd/jordansporthd_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/3R27PK2N/Al-Fajer-TV-preview-rev-1.png" group-title="GOBX-SPORT AR",AL FAJER TV 
+http://sa.xurvani.cfd:80/live/564500400/3839746022/660922.ts
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/fRFNy3Kf/Al-Fajer2-preview-rev-1.png" group-title="GOBX-SPORT AR",AL FAJER 2 
+http://sa.xurvani.cfd:80/live/564500400/3839746022/660921.ts
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/BbqWk2S3/Al-Fajer3-preview-rev-1.png" group-title="GOBX-SPORT AR",AL FAJER 3 
+http://sa.xurvani.cfd:80/live/564500400/3839746022/660920.ts
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/zDjYW27V/Al-Fajer4-preview-rev-1.png" group-title="GOBX-SPORT AR",AL FAJER 4 
+http://sa.xurvani.cfd:80/live/564500400/3839746022/660919.ts
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/L8Jcc9p8/Al-Fajer5-preview-rev-1.png" group-title="GOBX-SPORT AR",AL FAJER 5 
+http://sa.xurvani.cfd:80/live/564500400/3839746022/660918.ts
 #EXTINF:-1 tvg-logo="           " group-title="GOBX-SPORT AR",Arryadia TNT
 
 
